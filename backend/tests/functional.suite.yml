@@ -1,0 +1,14 @@
+suite_namespace: backend\tests\functional
+actor: FunctionalTester
+modules:
+    enabled:
+        - Yii2:
+            configFile: 'config/test-local.php'
+
+        - Db:
+            dsn: 'mysql:host=localhost;dbname=expensepro_test'
+            user: 'root'
+            password: ''
+            charset: 'utf8'
+            populate: true
+            cleanup: true

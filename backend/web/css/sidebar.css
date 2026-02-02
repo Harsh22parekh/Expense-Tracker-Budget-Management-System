@@ -1,0 +1,185 @@
+.admin-sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #2b3035;
+    color: #ddd;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* BRAND SECTION – Only Name with Gradient */
+.brand-section {
+    display: flex;
+    justify-content: center;   /* horizontally center */
+    align-items: center;       /* vertically center */
+    padding: 18px 20px;
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    height: 60px;              /* optional for perfect height */
+    text-align: center;
+}
+.brand-title {
+    text-align: center;
+    width: 100%;
+}
+
+/* SEARCH BAR */
+.sidebar-search {
+    position: relative;
+    padding: 15px 20px;
+}
+
+.search-input {
+    width: 100%;
+    background: #1f2326;
+    border: none;
+    padding: 10px 35px 10px 12px;
+    color: #ddd;
+    border-radius: 6px;
+}
+
+.search-input:focus {
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 30px;
+    top: 27px;
+    color: #aaa;
+}
+
+/* USER BOX */
+.user-box {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #3c4248;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+}
+
+.user-info .user-name {
+    color: #fff;
+    font-weight: 600;
+}
+
+.user-info .user-role {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+/* MENU */
+.menu {
+    padding-top: 10px;
+}
+
+/* Menu Items */
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #c8cbce;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.menu-item:hover {
+    background: #3c4146;
+    color: #fff;
+}
+
+.menu-item i {
+    margin-right: 12px;
+}
+
+/* DROPDOWN */
+.menu-dropdown {
+    width: 100%;
+}
+
+.dropdown-toggle {
+    position: relative;
+}
+
+/* REMOVE ADMINLTE's default right arrow */
+.menu-item .arrow::before,
+.menu-item .right::before {
+    content: none !important;
+}
+
+
+.arrow {
+    margin-left: auto;
+    transition: transform 0.25s ease;
+}
+
+.menu-dropdown.open .arrow {
+    transform: rotate(90deg);
+}
+
+.dropdown-content {
+    display: none;
+    flex-direction: column;
+    background: #1f2326;
+    padding-left: 50px;
+}
+
+.menu-dropdown.open .dropdown-content {
+    display: flex;
+}
+
+.dropdown-content a {
+    padding: 8px 0;
+    color: #bbb;
+    font-size: 14px;
+}
+
+.dropdown-content a:hover {
+    color: #fff;
+}
+
+/* Divider */
+.menu-divider {
+    border-color: #444;
+    margin: 15px 0;
+}
+/* ================= PUSHMENU FIX FOR CUSTOM SIDEBAR ================= */
+
+/* NORMAL STATE (SIDEBAR VISIBLE) */
+.admin-sidebar {
+    left: 0;
+    transition: margin-left 0.3s ease;
+}
+
+/* SIDEBAR HIDDEN */
+body.sidebar-collapse .admin-sidebar {
+    margin-left: -240px; /* SAME AS SIDEBAR WIDTH */
+}
+
+/* CONTENT SHIFT FIX */
+body:not(.sidebar-collapse) .content-wrapper,
+body:not(.sidebar-collapse) .main-header,
+body:not(.sidebar-collapse) .main-footer {
+    margin-left: 240px; /* SAME AS SIDEBAR WIDTH */
+}
+
+body.sidebar-collapse .content-wrapper,
+body.sidebar-collapse .main-header,
+body.sidebar-collapse .main-footer {
+    margin-left: 0;
+}
+

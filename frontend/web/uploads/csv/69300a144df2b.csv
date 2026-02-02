@@ -1,0 +1,6 @@
+category,amount,description,status,date
+Food,350,Coffee with friends,paid,2025-01-10
+Travel,1200,Taxi fare to office,paid,2025-01-11
+Shopping,999,Online purchase,unpaid,2025-01-08
+Bills,450,Electricity bill,paid,2025-01-05
+Health,700,Pharmacy medicines,paid,2025-01-07
